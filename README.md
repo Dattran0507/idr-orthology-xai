@@ -81,15 +81,17 @@ All sequence files (`data/raw/raw_full_proteins.faa`, `data/raw/idrs.faa`), meta
 
 ## Tools, Models & Versions
 
-| Component | Tool / Model | Notes |
+| Component | Tool / Model | Version / Notes |
 |---|---|---|
-| Runtime | Python 3.10+ | Tested on Google Colab standard runtime |
+| Runtime | Python | `3.13.18` (Google Colab CPU runtime; `CUDA available: False`) |
 | IDR prediction | `metapredict` | Used to extract the 42 IDRs in `data/raw/idrs.faa` |
 | Alignment baseline | NCBI BLAST+ (`blastp`) | All-vs-all pairwise output saved in `data/raw/idr_allvsall.tsv` |
 | Protein language model | `facebook/esm2_t6_8M_UR50D` | 8M params, 320-dim mean-pooled embeddings (excluding `<cls>`/`<eos>`) |
-| Core Python packages | See `requirements.txt` | `biopython>=1.81`, `pandas>=2.0`, `numpy>=1.24`, `scikit-learn>=1.3`, `xgboost>=2.0`, `shap>=0.44`, `torch>=2.1`, `transformers>=4.36`, `matplotlib>=3.7`, `seaborn>=0.13` |
+| Deep learning / PLM | `torch` / `transformers` | `2.14.1+cpu` / `5.24.1` |
+| ML & Interpretability | `scikit-learn` / `xgboost` / `shap` | `1.6.1` / `3.4.1` / `0.54.1` |
+| Other core packages | See `requirements.txt` | `biopython>=1.81`, `pandas>=2.0`, `numpy>=1.24`, `matplotlib>=3.7`, `seaborn>=0.13` |
 
-*For exact runtime versions on your Colab execution, run Cell 1 of `notebooks/idr_orthology_xai_colab.ipynb` and record the printed output.*
+*Exact runtime versions above were verified on Google Colab (standard CPU runtime, December 30, 2026) via Cell 1 of `notebooks/idr_orthology_xai_colab.ipynb`.*
 
 ---
 
