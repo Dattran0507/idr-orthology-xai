@@ -119,6 +119,12 @@ Full metrics including `LogisticRegression` are stored in `data/processed/ablati
 
 ---
 
+## AI Assistance & Data Integrity
+
+All 30 protein sequences, 42 IDR records, metadata, and BLAST+ inputs were independently curated and verified by the author from public Ensembl (Release 2026-07) and UniProtKB/Swiss-Prot records. Generative AI tools were used solely to assist with Python code drafting, debugging, and documentation formatting for the computational pipeline (`src/run_idr_xai_pipeline.py` and the Colab notebook). All scripts were executed by the author on Google Colab, and all reported metrics, figures, and scientific interpretations were verified directly from the generated outputs.
+
+---
+
 ## Citation & Reference
 
 This proof-of-concept builds on the yeast IDR orthogroup classification study:
